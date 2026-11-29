@@ -26,17 +26,18 @@
         <h1>Tell Us About Your Yard</h1>
         <p>Share your contact details and the service you need, and we'll reply within one business day.</p>
         <form action="#" method="post" class="quote-form">
+            <p>Fields marked with * are required.</p>
             <div>
-                <label for="full_name">Full name: </label>
-                <input type="text" id="full_name" name="full_name">
+                <label for="full_name">Full name*: </label>
+                <input type="text" id="full_name" name="full_name" required>
             </div>
             <div>
                 <label for="phone_number">Phone number:</label>
                 <input type="tel" id="phone_number" name="phone_number">
             </div>
             <div>
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email">
+                <label for="email">Email*:</label>
+                <input type="email" id="email" name="email" required>
             </div>
             <div>
                 <label for="service">Service</label>
@@ -50,7 +51,8 @@
 
             <div>
                 <label for="additional_information">Additional information: </label>
-                <textarea id="additional_information" name="additional_information" rows="8"></textarea>
+                <textarea id="additional_information" name="additional_information" rows="8" maxlength="500" aria-describedby="info_hint"></textarea>
+                <p id="info_hint" class="hint">Up to 500 characters</p>
             </div>
             <fieldset>
                 <legend>How to contact you?</legend>
@@ -61,7 +63,7 @@
                 </div>
 
                 <div>
-                    <input type="radio" id="contact_email" name="contact_method" value="email">
+                    <input type="radio" id="contact_email" name="contact_method" value="email" checked>
                     <label for="contact_email">Email</label>
                 </div>
             </fieldset>
@@ -69,16 +71,23 @@
         </form>
     </main>
 
-    <footer>
-        <a href="tel:+15125550123">(512) 555-0123</a>
-        <ul>
-            <li>1234 Example Lane, Austin, TX 78701</li>
-            <li>Mon to Fri: 8:00 am to 6:00 pm</li>
-            <li>Sat: 8:00 am to 2:00 pm</li>
-            <li>Sun: Closed</li>
-        </ul>
-        <p>Sample content for a portfolio concept project. Not a real business.</p>
-    </footer>
+    <footer class="site-footer">
+    <div class="footer-column">
+      <h2>Contact</h2>
+      <a href="tel:+15125550123" class="footer-link">(512) 555-0123</a>
+      <p>1234 Example Lane, Austin, TX 78701</p>
+    </div>
+    <div class="footer-column">
+      <h2>Hours</h2>
+      <ul>
+        <li>Mon to Fri: 8:00 am to 6:00 pm</li>
+        <li>Sat: 8:00 am to 2:00 pm</li>
+        <li>Sun: Closed</li>
+      </ul>
+    </div>
+    <p class="footer-note">Sample content for a portfolio concept project. Not a real business.</p>
+  </footer>
+
 
 </body>
 
