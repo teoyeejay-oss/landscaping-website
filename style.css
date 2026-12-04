@@ -70,8 +70,11 @@ h3 {
 }
 
 .hero {
-  background-color: var(--color-hero-bg);
-  padding: 3rem 1.5rem;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 5rem 1.5rem;
+  color: var(--color-white);
 }
 
 .services {
