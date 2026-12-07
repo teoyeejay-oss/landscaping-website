@@ -34,7 +34,7 @@ A mobile-first, four-page website for a fictional lawn care and landscaping comp
 
 | Performance | Accessibility | Best Practices | SEO |
 |---|---|---|---|
-| …… | 94 | 96 | 91 |
+| 96 | 94 | 96 | 91 |
 
 ## Credits
 
