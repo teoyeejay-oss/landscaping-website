@@ -1,51 +1,51 @@
-# Landscaping Website (Concept Project)
+# Fresh Lawn Co. (Concept Website)
 
-A mobile-first homepage and small multi-page website for a fictional landscaping and lawn care company. This is a portfolio project I'm building to practice creating professional websites for small local service businesses.
+A mobile-first, four-page website for a fictional lawn care and landscaping company in Austin, TX. Built as a portfolio project to practice designing and building professional websites for small local service businesses.
 
-> **Note:** The company, reviews, licence details and phone number are all sample content. They do not represent a real business.
+> **Note:** The company, reviews, licence details, address and phone number are all sample content. They do not represent a real business.
 
-## Status
+**Live site:** https://teoyeejay-oss.github.io/landscaping-website/
 
-Work in progress. Currently building the homepage structure in plain HTML.
+![Home page on desktop and mobile](images/screenshot-home.png)
 
-## Goals
+## Pages
 
-- Build a clear, trustworthy website that helps visitors understand the services and request a free quote
-- Practice semantic HTML, responsive layout and accessible design
-- Design for phones first, then larger screens
+- **Home:** hero with calls to action, services overview, trust section with sample reviews, footer
+- **Services:** four services with photos, how it works, call to action
+- **Contact:** free quote request form with validation
+- **Thank you:** confirmation page shown after submitting the demo form
 
-## Planned pages
+## Features
 
-- [ ] Home
-- [ ] Services
-- [ ] About Us
-- [ ] Gallery
-- [ ] Contact (free quote request form)
-
-## Homepage sections
-
-- [ ] Header with navigation
-- [ ] Hero with a "Get a Free Quote" call to action
-- [ ] Services
-- [ ] Why Choose Us (reviews, licensed and insured)
-- [ ] Footer with contact details and a second call to action
-
-Later: Before and After, About the Owner, FAQ, Service Areas.
+- Responsive layout designed mobile-first, with a sticky header and a two-column footer on larger screens
+- Quote request form with required fields, email format check and valid/invalid styling
+- The form is a demo: it redirects to a thank-you page and no data is sent or stored
+- Accessible details: semantic HTML, labelled form fields, visible focus states, alt text, ARIA labels on star ratings
+- Design system with CSS custom properties for colours
 
 ## Built with
 
 - HTML
-- CSS (Flexbox and Grid)
-- JavaScript (navigation menu, form validation)
+- CSS (Flexbox, custom properties, media queries)
+- JavaScript (demo form redirect)
+- Hosted on GitHub Pages
 
-## Design approach
+## Lighthouse results (mobile)
 
-I studied several local landscaping company websites to understand what visitors expect to see, such as clear services, trust signals and an easy way to get in touch. The layout and all written content in this project are my own.
+| Performance | Accessibility | Best Practices | SEO |
+|---|---|---|---|
+| …… | …… | …… | …… |
 
-## Run it locally
+## What I learned
 
-1. Clone this repository
-2. Open `index.html` in your browser
+- ……
+- ……
+- ……
+
+## Credits
+
+- Photos: …… on Unsplash / Pexels (add the photographer's name and link for each image)
+- Icons: Feather Icons (MIT licence)
 
 ## Author
 
