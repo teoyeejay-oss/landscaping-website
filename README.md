@@ -36,12 +36,6 @@ A mobile-first, four-page website for a fictional lawn care and landscaping comp
 |---|---|---|---|
 | …… | 94 | 96 | 91 |
 
-## What I learned
-
-- ……
-- ……
-- ……
-
 ## Credits
 
 - Photos: …… on Unsplash / Pexels (add the photographer's name and link for each image)
