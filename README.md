@@ -38,7 +38,7 @@ A mobile-first, four-page website for a fictional lawn care and landscaping comp
 
 ## Credits
 
-- Photos: …… on Unsplash / Pexels (add the photographer's name and link for each image)
+- Photos: from Unsplash 
 - Icons: Feather Icons (MIT licence)
 
 ## Author
