@@ -8,16 +8,20 @@
         content="Explore our lawn care services: mowing, maintenance, edging and trimming, and yard cleanup. Simple process, free quotes.">
     <title>Our Services | Fresh Lawn Co.</title>
     <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="canonical" href="https://teoyeejay-oss.github.io/landscaping-website/service.html">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Our Services | Fresh Lawn Co.","url":"https://teoyeejay-oss.github.io/landscaping-website/service.html","description":"Fictional business website for a JayT Web Design portfolio concept. This is not a real service provider.","inLanguage":"en"}</script>
 </head>
 
 <body>
     <header>
         <a href="index.html" class="logo">Fresh Lawn Co.</a>
-        <nav>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true"></span></button>
+        <nav id="site-nav" aria-label="Main navigation">
             <ul>
                 <li><a href="service.html" aria-current="page">Our Services</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="#why-choose-us">Why choose us</a></li>
+                <li><a href="index.html#why-choose-us">Why choose us</a></li>
                 <li><a href="contact.html" class="get-a-free-quote">Get a Free Quote</a></li>
             </ul>
         </nav>
@@ -31,7 +35,7 @@
 
         <div class="service-details">
             <article class="card">
-                <img src="images/service-mowing.jpg" alt="A freshly mowed lawn with neat stripes" loading="lazy">
+                <img src="images/service-mowing.webp" width="800" height="1203" alt="Worker trimming grass along the edge of a garden" loading="lazy">
                 <h2>Lawn Mowing</h2>
                 <p>Regular mowing at the right height to keep your lawn thick, even and healthy.</p>
                 <ul>
@@ -43,7 +47,7 @@
                     weekends.</p>
             </article>
             <article class="card">
-                <img src="images/service-maintenence.jpg" alt="……" loading="lazy">
+                <img src="images/service-maintenence.webp" width="800" height="450" alt="Close-up of a healthy green lawn" loading="lazy">
                 <h2>Lawn Maintenance</h2>
                 <p>A regular care plan that keeps your lawn healthy all year, not just after a mow.</p>
                 <ul>
@@ -55,7 +59,7 @@
                     surprises.</p>
             </article>
             <article class="card">
-                <img src="images/service-edging.jpg" alt="……" loading="lazy">
+                <img src="images/service-edging.webp" width="800" height="533" alt="Hedge trimmer shaping a dense green shrub" loading="lazy">
                 <h2>Edging and Trimming</h2>
                 <p>Crisp edges along beds, paths and driveways for a clean, finished look.</p>
                 <ul>
@@ -68,7 +72,7 @@
                     or a home sale.</p>
             </article>
             <article class="card">
-                <img src="images/service-cleanup.jpg" alt="……" loading="lazy">
+                <img src="images/service-cleanup.webp" width="800" height="536" alt="Worker clearing fallen leaves from a lawn" loading="lazy">
                 <h2>Yard Cleanup</h2>
                 <p>Removing leaves, branches and debris so your yard feels fresh again.</p>
                 <ul>

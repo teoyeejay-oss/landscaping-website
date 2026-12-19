@@ -5,16 +5,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Fresh Lawn Co. offers reliable lawn mowing, maintenance and yard cleanup in Austin, TX. Get a free, no-obligation quote today.">
-  <title>Fresh Lawn Co. | Lawn Care and Landscaping</title>
+    content="Portfolio demo for lawn mowing, yard maintenance and cleanup in Austin, TX. Explore Fresh Lawn Co. and its sample quote process.">
+  <title>Lawn Care &amp; Landscaping in Austin, TX | Fresh Lawn Co. (Demo)</title>
+  <link rel="preload" as="image" href="images/hero-mobile.webp" media="(max-width: 767px)" fetchpriority="high">
+  <link rel="preload" as="image" href="images/hero.webp" media="(min-width: 768px)" fetchpriority="high">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="canonical" href="https://teoyeejay-oss.github.io/landscaping-website/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Lawn Care & Landscaping in Austin, TX | Fresh Lawn Co. (Demo)","url":"https://teoyeejay-oss.github.io/landscaping-website/","description":"Fictional business website for a JayT Web Design portfolio concept. This is not a real service provider.","inLanguage":"en"}</script>
 </head>
 
 <body>
 
   <header>
     <a href="index.html" class="logo">Fresh Lawn Co.</a>
-    <nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true"></span></button>
+        <nav id="site-nav" aria-label="Main navigation">
       <ul>
         <li><a href="service.html">Our Services</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -83,6 +89,11 @@
         </li>
       </ul>
     </section>
+    <section class="home-final-cta" aria-labelledby="home-ready">
+      <h2 id="home-ready">Ready for a better-looking yard?</h2>
+      <p>Tell us what your lawn needs and request a free, no-obligation quote.</p>
+      <a href="contact.html" class="get-a-free-quote btn-light">Get a Free Quote</a>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -102,7 +113,6 @@
     <p class="footer-note">Sample content for a portfolio concept project. Not a real business.</p>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 
 </html>
